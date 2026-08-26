@@ -1,0 +1,208 @@
+Category,Model,Lower,Upper,Distribution,Source
+Discount rate,0.03,0.03,0.03,,
+Age at start of screening,30,30,30,,-13
+Cohort size,"1,00,000","1,00,000","1,00,000",,hypothetical
+Proportion of target population who underwent first screen,0.7,0.56,0.84,normal,-14
+Proportion of those who underwent second screen (confirmatory testing),0.63,0.504,0.756,normal,Assumption (15; 16)
+Prevalence of diabetes India (at 30 years),0.034,0.027516,0.04127,beta,-17
+Prevalence of prediabetes India (at 30 years),0.058,0.046,0.07,beta,-17
+Prevalence of hypertension India at 30 yrs,0.01,0.008,0.012,beta,-18
+Coverage of routine diagnosis (diabetes),0.003,0.002,0.004,beta,-19
+Coverage of treatment for diabetes India,0.54,0.43,0.65,,-20
+Coverage of Treatment hypertension,0.2,0.16,0.23,,-20
+Coverage of treatment in diabetes & hypertension (assumed same as diabetes),0.54,0.43,0.65,beta,
+Age-specific (in years) All-cause mortality,,,,,
+25-30,0.002,0.001,0.002,,
+30-35,0.002,0.001,0.002,beta,-21
+35-40,0.002,0.002,0.003,,
+40-45,0.003,0.002,0.005,,
+45-50,0.005,0.004,0.007,,
+50-55,0.008,0.007,0.01,,
+55-60,0.013,0.01,0.015,,
+60-65,0.019,0.015,0.023,,
+65-70,0.03,0.024,0.036,,
+70-75,0.046,0.036,0.054,,
+75-80,0.068,0.054,0.082,,
+80-85,0.11,0.088,0.132,,
+Annual probability of developing prediabetes,,,,,
+20-29,0.025,0.019,0.029,,
+30-39,0.028,0.022,0.033,,
+40-49,0.035,0.028,0.042,beta,-22
+50-59,0.035,0.028,0.042,,
+60 and above,0.035,0.029,0.043,,
+Annual probability of developing hypertension,,,,,
+30-34,0.045,0.036,0.054,,
+35-44,0.065,0.052,0.078,,
+45-54,0.11,0.088,0.132,beta,-23
+55-64,0.162,0.129,0.194,,
+65 and above,0.153,0.122,0.184,,
+Annual probability of progression of prediabetes to diabetes,0.056,0.045,0.067,,-22
+Annual probability of regression of prediabetes to normal glucose tolerance,0.00033,0.0002,0.0004,,
+Retinopathy,,,,,
+Risk of developing retinopathy in diagnosed and treated in diabetes,0.01,0.008,0.012,,
+Risk of developing retinopathy in undiagnosed in diabetes,0.03,0.025,0.037,beta,(2;3)
+Risk of developing retinopathy in diagnosed and treated in diabetes & hypertension,0.017,0.013,0.02,,
+Risk of developing retinopathy in undiagnosed in diabetes & hypertension,0.05,0.04,0.06,,
+NPDR to PDR,0.059,0.047,0.07,,
+NPDR to Macular Edema,0.06,0.072,0.048,,-1
+PDR to Macular Edema,0.06,0.072,0.048,,
+PDR to blindness,0.02,0.016,0.024,,
+ME to blindness,0.03,0.036,0.024,,
+NPDR/PDR/ME/blindness to all-cause mortality,Age group specific,,,,-21
+Stroke,,,,,
+Risk of developing stroke in diagnosed and treated in diabetes,0.0022,0.0017,0.0026,,
+Risk of developing stroke in undiagnosed in diabetes,0.0027,0.0033,0.0022,beta,
+Risk of developing stroke in diagnosed and treated in hypertension,0.0014,0.0017,0.0011,,
+Risk of developing stroke in undiagnosed in hypertension,0.003,0.0031,0.0047,,(2; 24; 25)
+Risk of developing stroke in diagnosed and treated in diabetes & hypertension,0.0071,0.0085,0.0056,,
+Risk of developing stroke in undiagnosed in diabetes & hypertension,0.0088,0.011,0.007,beta,
+stroke to death due to complication,0.125,,,,-7
+stroke to death from all cause,Age group specific,,,,-21
+Nephropathy,,,,,
+Risk of developing in diagnosed and treated diabetes,0.007,0.009,0.006,,
+Risk of developing in undiagnosed diabetes,0.022,0.017,0.026,beta,(2; 3)
+Risk of developing in diagnosed and treated hypertension,0.004,0.0032,0.0049,,
+Risk of developing in undiagnosed hypertension,0.011,0.009,0.014,,
+Risk of developing in diagnosed and treated in diabetes & hypertension,0.0122,0.009,0.014,,
+Risk of developing in undiagnosed diabetes & hypertension,0.035,0.029,0.043,,
+microalbuminuria to macroalbuminuria,0.027,0.022,0.033,,-8
+microalbuminuria to end stage renal disease (ESRD) with medical management/dialysis/renal transplant,0.002,0.002,0.004,,
+macroalbuminuria to ESRD with medical management/dialysis/renal transplant,0.022,0.018,0.027,,
+ESRD dialysis to ESRD with Renal Transplant,0.006,0.005,0.006,,
+ESRD with medical management/dialysis/renal transplant to death due to disease,0.163,0.13,0.196,,
+Microalbuminuria/macroalbuminuria/ESRD to all cause death,Age group specific,,,beta,-21
+Foot Ulcer,,,,,
+Risk of developing foot ulcer in diagnosed and treated in diabetes,0.006,0.005,0.007,,
+Risk of developing foot ulcer in undiagnosed in diabetes,0.026,0.021,0.031,,
+Risk of developing foot ulcer in diagnosed and treated in diabetes and hypertension,0.013,0.01,0.015,,(2; 3)
+Risk of developing foot ulcer in undiagnosed in diabetes and hypertension,0.054,0.043,0.065,beta,
+simple diabetic foot ulcer (DFU) to infected DFU,0.09,0.072,0.108,,-12
+infected DFU to survived minor amputation,0.161,0.129,0.194,,
+infected DFU to survived major amputation,0.049,0.039,0.059,,
+Coronary Heart Disease,,,,,
+Risk of developing in diagnosed and treated diabetes,0.008,0.007,0.011,,
+Risk of developing in undiagnosed diabetes,0.011,0.009,0.014,,
+Risk of developing in diagnosed and treated hypertension,0.01,0.008,0.012,beta,
+Risk of developing in undiagnosed hypertension,0.016,0.013,0.02,,(2; 24)
+Risk of developing in diagnosed and treated diabetes and hypertension,0.014,0.011,0.017,,
+Risk of developing in undiagnosed diabetes and hypertension,0.019,0.015,0.023,,
+Post myocardial infarction to re-infarction,0.001,0.001167,0.00175,,
+Myocardial infarction (MI) to death due to disease,0.089,0.071,0.107,beta,-9
+Heart failure to death due to disease,0.112,0.09,0.134,,-11
+Effectiveness Parameters,,,,,
+Sensitivity of random blood glucose,0.823,0.66,0.988,normal,
+Specificity of random blood glucose,0.824,0.659,0.988,normal,(26; 27)
+Sensitivity of fasting glucose,0.6,0.48,0.72,normal,
+Specificity of fasting glucose,0.99,0.9603,1,normal,
+Sensitivity of HbA1c,0.5,0.4,0.6,normal,
+Specificity of HbA1c,0.97,0.94,0.99,normal,-27
+Sensitivity of screening for diabetes (OGTT),1,0.8,1,normal,
+Specificity of screening for diabetes (OGTT),1,0.8,1,normal,
+Sensitivity for blood pressure measurement (anaeroid),0.867,0.6936,1,normal,-28
+Specificity for blood pressure measurement (anaeroid),0.987,0.977,0.996,normal,
+Care Seeking Patterns,,,,,
+Public facility sought for diabetes or hypertension,0.254,0.203,0.305,normal,
+Private facility sought for diabetes or hypertension,0.746,0.597,0.895,normal,
+Proportion of patients seeking care for diabetes or hypertension in public subcentres and primary health care facility (PHC),0.038,0.0308,0.0462,normal,(6; 29)
+Proportion of patients seeking care for diabetes or hypertension in public community health care facility (CHC),0.0215,0.0172,0.0258,normal,
+Proportion of patients seeking care for diabetes or hypertension in public sector hospital (DH),0.1358,0.10864,0.16296,normal,
+Proportion of patients seeking care for diabetes or hypertension in public sector tertiary hospital,0.0582,0.04656,0.06984,normal,
+Prop seeking care in clinic based/related care in private for diabetes or hypertension,0.355,0.284,0.426,normal,
+Prop seeking care in hospital based/related care in private for diabetes or hypertension,0.391,0.313,0.469,normal,
+Number of visits required for follow up for NPDR/PDR/ME patient,1,0.7,1.3,normal,-1
+Prop of Myocardial infarction (MI) patients seeking any surgical intervention,0.1,0.07,0.13,normal,
+Prop of MI patients seeking Percutaneous transluminal coronary angioplasty (PTCA),0.08,0.056,0.104,normal,-9
+Prop of MI patients seeking Coronary artery bypass grafting (CABG),0.02,0.014,0.026,normal,
+Prop of MI seeking medical treatment,0.9,0.63,1,normal,
+No of visits for microalbuminuria/macroalbuminuria/ESRD medical management,2,,,,3-6 months check-up (assumed)
+No of visits for hemodialysis annually,156,,,,-30
+Prop of those who sought Renal Transplant,0.02,0.014,0.026,normal,
+Follow up visit annually for foot ulcer,1,,,,assumed
+Health System Costs (in INR),,,,,
+Health system cost for screening for diabetes & hypertension at weighted coverage of 70%,38.73,27.1,50.35,,
+Health system cost for Random/Fasting capillary glucose at Primary health care (PHC),24.97,27.111,50.349,,-14
+Health system cost for Random/Fasting capillary blood glucose at community health centre (CHC),27.16,19.012,35.308,,
+Health system cost for Random/Fasting blood glucose capillary district hospital (DH),22,15.4,28.6,,
+Cost for HbA1c,130,,,,-31
+Health system cost of blood pressure (BP) testing at PHC,81.09,56.763,105.417,,(32; 33)
+Health system cost of BP testing at CHC,104.11,72.877,135.343,,
+Health system cost of BP testing at DH,147.47,103.229,191.711,gamma,
+BP testing at clinic,141,98.7,183.3,,Assumed to be borne by patient & calculated from private OOPE at clinic minus drug OOPE (NSSO 71st round)
+BP testing at private hospital,198,138.6,257.4,,Assumed to be borne at OOPE by patient & calculated from private OOPE at clinic minus drug OOPE (NSSO 71st round)
+Cost for Health advice counselling for prediabetes,15,10.5,19.5,,-34
+Number of visits for treatment at PHC/CHC/DH for diabetes/hypertension,3,2.1,3.9,,-14
+Health system cost for treating diabetes and hypertension at PHC,74,51.8,96.2,,
+Health system cost for treating diabetes and hypertension at CHC,114,79.8,148.2,,(32; 33)
+Health system cost for treating diabetes and hypertension at DH,297,207.9,386.1,,
+Health system cost for outpatient visit tertiary care,510,357,663,,-35
+Annual Out of Pocket Expenditure (OOPE) for treating uncomplicated Diabetes at PHC/CHC,7615,4801,10429,,-6
+Annual OOPE for treating uncomplicated diabetes at public tertiary care hospital,18585,13009,24161,gamma,-14
+Annual OOPE for treating diabetes at private clinic,25376,20369,30383,,-6
+Annual OOPE for treating diabetes at private hospital,22457,20549,24364,,
+OOPE on treating uncomplicated diabetes per OPD visit at public tertiary care hospital per visit,4646,3907,5348,,-14
+Annual OOPE for treating uncomplicated hypertension at PHC/CHC,5078,3599,6555,,-6
+Annual OOPE for treating uncomplicated hypertension at public sector secondary hospital,7882,6929,8837,,
+OOPE on treating uncomplicated hypertension at public tertiary care per visit,1392,1237,1539,,-14
+Annual OOPE for treating uncomplicated hypertension at private clinic,13211,12257,14164,,
+Annual OOPE for treating uncomplicated hypertension at private hospital,16860,15430,18291,,
+OOPE on hypertension public sector,8239,5767,10710,,
+OOPE hypertension private sector,23194,16235,30152,gamma,-6
+Annual OOPE for treating Diabetes & Hypertension at PHC/CHC,10559,7745,13372,,
+Annual OOPE for treating uncomplicated diabetes & hypertension public secondary hospital,13926,12591,15261,,
+Annual OOPE for treating Diabetes & Hypertension public tertiary hospital,11136,7795,14476,,-14
+Annual OOPE for treating Diabetes & Hypertension private clinic,35133,30125,40139,,-6
+Annual OOPE for treating Diabetes & Hypertension private hospital,34354,32446,36261,,
+Cost of Treatment and follow up of Complications (in INR),,,,,
+Retinopathy,,,,,
+Per patient health system cost of follow up (outpatient visit),338,273,507,,-5
+Per patient OOPE on follow up (medical) for NPDR in public hospital,170,119,221,gamma,-6
+Per patient OOPE on follow up (medical) for NPDR in private hospital,452,316.4,587.6,,
+Per patient cost per laser treatment for PDR/ME,14704,8359,15525,,-5
+Coronary Heart Disease,,,,,
+Per patient cost of medical treatment for MI including thrombolysis,28744,20121,37367,,
+Per Patient cost of surgical intervention PTCA,37428,26200,48656,,-5
+Per Patient health system cost of surgical interventions for CABG,104342,73039,135645,,
+Per patient health system cost on follow up for Post MI,182,127,237,,-4
+Per patient OOPE on follow up for Post MI,477,333.9,620.1,gamma,-6
+Per patient OOPE on medical treatment for MI including thrombolysis,28744,20121,37367,,-5
+Per patient OOPE on PTCA,37428,261200,48656,,
+Per Patient OOPE on CABG,104342,73039,135645,,
+Per patient OOPE on follow up for Post MI in private,762,533,991,,-6
+Nephropathy,,,,,
+Per Patient health system cost of treatment/follow up for outpatient consultation at public tertiary care hospital,510,217,403,,-35
+Health system cost of hemodialysis per session at secondary care,1186,830,1542,,-36
+Per Patient per visit OOPE on treatment (medical) for microalbuminuria/macroalbuminria/ESRD with conservative management,477,334,620,gamma,-6
+Health system cost of hemodialysis per session public tertiary care public,4148,2904,5392,,-37
+OOPE on per hemodialysis at public tertiary care,2838,1987,3689,,
+Cost of Renal transplant,85000,59500,110500,,-31
+Per Patient per visit OOPE on treatment (medical) for micro/macroalbuminuria/ESRD with conservative management in private,787,551,1023,,-6
+Stroke,,,,,
+Per Patient health system cost of surgical interventions for stroke,100000,70000,130000,,-36
+Per outpatient consultation cost at public sector tertiary care,510,357,663,,-35
+Per patient OOPE on outpatient follow up for Post stroke,477,333.9,620.1,gamma,-6
+Per patient OOPE on outpatient follow up for Post stroke in private,762,533,991,,
+Foot ulcer,,,,,
+Per outpatient visit health system cost at public sector tertiary care,510,357,663,,-35
+Per Patient OOPE on treatment (medical) for uncomplicated foot ulcer,1150,805,1495,,-6
+Per Patient average OOPE on outpatient consultation for treatment/follow up for infected foot ulcer,5274,3692,6856,gamma,-14
+Per Patient health system cost of treatment for Post ulcer minor/major amputation,15588,10912,20264,,-5
+Utility values,,,,,
+Healthy/Prediabetes,1,1,1,,assumed
+Uncomplicated diabetes,0.79,0.64,0.96,beta,-14
+Uncomplicated hypertension,0.902,0.7216,1,,
+Uncomplicated diabetes & hypertension,0.72,0.576,0.864,,
+Non-proliferative diabetic retinopathy,0.71,0.568,0.852,,
+Proliferative diabetic retinopathy,0.71,0.568,0.852,,-4
+Macular Edema,0.66,0.528,0.792,,
+Blindness,0.06,0.048,0.072,,
+Stroke/survived stroke,0.667,0.5336,0.8,,-14
+Myocardial Infarction (MI),0.671,0.53,0.8,,(38) & (14)
+Survived MI,0.7,0.56,0.851,,
+Heart failure,0.608,0.486,0.73,,-39
+Microalbuminuria/macroalbuminria/ESRD with conservative management,0.64,0.512,0.768,,(40) & (14)
+End Stage Renal Disease (ESRD) with Dialysis,0.51,0.408,0.612,,
+ESRD with Renal Transplant,0.602,0.482,0.72,,
+Simple ulcer,0.61,0.494,0.741,,
+Infected ulcer,0.57,0.461,0.692,,
+Survived minor amputation,0.56,0.448,0.672,,-12
+Survived major amputation,0.51,0.409,0.613,,
